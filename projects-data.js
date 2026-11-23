@@ -5,6 +5,23 @@
 
 window.PORTFOLIO_ITEMS = [
   {
+    "title": "Shooting with Lucia from GTA 6.",
+    "type": "carousel",
+    "link": "https://www.instagram.com/p/DgDdmn0oEST/",
+    "featured": true,
+    "hasBadge": true,
+    "w": 1080,
+    "h": 1350,
+    "slides": [
+      "assets/projets/instagram/DgDdmn0oEST/slide_1.jpg",
+      "assets/projets/instagram/DgDdmn0oEST/slide_2.jpg",
+      "assets/projets/instagram/DgDdmn0oEST/slide_3.jpg"
+    ],
+    "src": "assets/projets/instagram/DgDdmn0oEST/slide_1.jpg",
+    "fallbackSrc": "assets/projets/instagram/DgDdmn0oEST/slide_1.jpg",
+    "poster": "assets/projets/instagram/DgDdmn0oEST/slide_1.jpg"
+  },
+  {
     "title": "Our new track « sometimes » drops soon!",
     "type": "carousel",
     "link": "https://www.instagram.com/p/DfXkmltAnsg/",
@@ -24,6 +41,23 @@ window.PORTFOLIO_ITEMS = [
     "poster": "assets/projets/instagram/DfXkmltAnsg/slide_1.jpg"
   },
   {
+    "title": "R32",
+    "type": "carousel",
+    "link": "https://www.instagram.com/p/DfFhlg7gt27/",
+    "featured": true,
+    "hasBadge": true,
+    "w": 1080,
+    "h": 1350,
+    "slides": [
+      "assets/projets/instagram/DfFhlg7gt27/slide_1.jpg",
+      "assets/projets/instagram/DfFhlg7gt27/slide_2.jpg",
+      "assets/projets/instagram/DfFhlg7gt27/slide_3.jpg"
+    ],
+    "src": "assets/projets/instagram/DfFhlg7gt27/slide_1.jpg",
+    "fallbackSrc": "assets/projets/instagram/DfFhlg7gt27/slide_1.jpg",
+    "poster": "assets/projets/instagram/DfFhlg7gt27/slide_1.jpg"
+  },
+  {
     "title": "Streetwear Noir",
     "type": "carousel",
     "link": "https://www.instagram.com/p/DfAST-woNwX/",
@@ -39,6 +73,23 @@ window.PORTFOLIO_ITEMS = [
     "src": "assets/projets/instagram/DfAST-woNwX/slide_1.jpg",
     "fallbackSrc": "assets/projets/instagram/DfAST-woNwX/slide_1.jpg",
     "poster": "assets/projets/instagram/DfAST-woNwX/slide_1.jpg"
+  },
+  {
+    "title": "Silvia S15 🎃🔮",
+    "type": "carousel",
+    "link": "https://www.instagram.com/p/De18lCJIIe-/",
+    "featured": true,
+    "hasBadge": true,
+    "w": 1080,
+    "h": 1350,
+    "slides": [
+      "assets/projets/instagram/De18lCJIIe-/slide_1.jpg",
+      "assets/projets/instagram/De18lCJIIe-/slide_2.jpg",
+      "assets/projets/instagram/De18lCJIIe-/slide_3.jpg"
+    ],
+    "src": "assets/projets/instagram/De18lCJIIe-/slide_1.jpg",
+    "fallbackSrc": "assets/projets/instagram/De18lCJIIe-/slide_1.jpg",
+    "poster": "assets/projets/instagram/De18lCJIIe-/slide_1.jpg"
   },
   {
     "title": "nocturnal.",
@@ -73,6 +124,36 @@ window.PORTFOLIO_ITEMS = [
     "src": "assets/projets/instagram/DersLAZIAVN/slide_1.jpg",
     "fallbackSrc": "assets/projets/instagram/DersLAZIAVN/slide_1.jpg",
     "poster": "assets/projets/instagram/DersLAZIAVN/slide_1.jpg"
+  },
+  {
+    "title": "Night Spa 🌒🏃‍♂️",
+    "type": "carousel",
+    "link": "https://www.instagram.com/p/DehXUZxgjKY/",
+    "featured": true,
+    "hasBadge": true,
+    "w": 1080,
+    "h": 1350,
+    "slides": [
+      "assets/projets/instagram/DehXUZxgjKY/slide_1.jpg",
+      "assets/projets/instagram/DehXUZxgjKY/slide_2.jpg",
+      "assets/projets/instagram/DehXUZxgjKY/slide_3.jpg"
+    ],
+    "src": "assets/projets/instagram/DehXUZxgjKY/slide_1.jpg",
+    "fallbackSrc": "assets/projets/instagram/DehXUZxgjKY/slide_1.jpg",
+    "poster": "assets/projets/instagram/DehXUZxgjKY/slide_1.jpg"
+  },
+  {
+    "title": "A dream come true. ✨Thank you to @trapcity @davidrkramer 🙏",
+    "type": "video",
+    "link": "https://www.instagram.com/reel/DZF7ROvCp-T/",
+    "featured": true,
+    "hasBadge": true,
+    "w": 720,
+    "h": 1280,
+    "src": "assets/projets/instagram/DZF7ROvCp-T/video.mp4",
+    "fallbackSrc": "assets/projets/instagram/DZF7ROvCp-T/video.mp4",
+    "poster": "assets/projets/instagram/DZF7ROvCp-T/poster.webp",
+    "posterFallback": "assets/projets/instagram/DZF7ROvCp-T/poster.jpg"
   },
   {
     "title": "41 Frozen - @trinsic.music x @robinwattier",
@@ -139,19 +220,6 @@ window.PORTFOLIO_ITEMS = [
     "src": "assets/projets/instagram/DQH7JufjL0z/slide_1.jpg",
     "fallbackSrc": "assets/projets/instagram/DQH7JufjL0z/slide_1.jpg",
     "poster": "assets/projets/instagram/DQH7JufjL0z/slide_1.jpg"
-  },
-  {
-    "title": "Snow Strippers - Under Your Spell (Remix by Izzy X & Robin Wattier)",
-    "type": "video",
-    "link": "https://www.instagram.com/reel/DG1QqXdhuFFm9_SXJsA0-7svDqYJUa83XG0mwI0/",
-    "featured": true,
-    "hasBadge": true,
-    "w": 720,
-    "h": 1280,
-    "src": "assets/projets/instagram/DG1QqXdhuFFm9_SXJsA0-7svDqYJUa83XG0mwI0/video.mp4",
-    "fallbackSrc": "assets/projets/instagram/DG1QqXdhuFFm9_SXJsA0-7svDqYJUa83XG0mwI0/video.mp4",
-    "poster": "assets/projets/instagram/DG1QqXdhuFFm9_SXJsA0-7svDqYJUa83XG0mwI0/poster.webp",
-    "posterFallback": "assets/projets/instagram/DG1QqXdhuFFm9_SXJsA0-7svDqYJUa83XG0mwI0/poster.jpg"
   },
   {
     "title": "Making his debut on the channel is the great @robinwattier with Lakeside.",

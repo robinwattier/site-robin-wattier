@@ -851,13 +851,28 @@ function applyMediaDetails(post, media) {
 // Scraping
 // ---------------------------------------------------------------------------
 
+function isValidEmptyProfileHtml(html, profileUrl = '') {
+  if (!html || typeof html !== 'string') return false;
+  if (/\/accounts\/login|\/challenge\//i.test(html) && !/edge_owner_to_timeline_media|PolarisProfilePageContentQuery/i.test(html)) {
+    return false;
+  }
+  const usernameMatch = String(profileUrl).match(/instagram\.com\/([A-Za-z0-9_.]+)/i);
+  const username = usernameMatch ? usernameMatch[1] : '';
+  const hasProfilePayload = /edge_owner_to_timeline_media|PolarisProfilePageContentQuery|profile_pic_url/i.test(html);
+  const hasEmptyCount = /"edge_owner_to_timeline_media"\s*:\s*\{\s*"count"\s*:\s*0|"media_count"\s*:\s*0/i.test(html);
+  const hasUsername = !username || new RegExp(`"username"\\s*:\\s*"${username}"`, 'i').test(html);
+  return hasProfilePayload && hasEmptyCount && hasUsername;
+}
+
 async function scrapeInstagramProfile(profileUrl) {
   const chromePath = findChromePath();
   console.log(`🚀 Analyse du profil public Instagram (${profileUrl})${chromePath ? ' [HTTP SSR + repli Chrome]' : ' [HTTP SSR]'}...`);
   let posts = [];
+  let validEmpty = false;
   const html = await fetchDomWithRetry(profileUrl, chromePath, (h) => {
     posts = parseProfilePosts(h);
-    return posts.length > 0;
+    validEmpty = posts.length === 0 && isValidEmptyProfileHtml(h, profileUrl);
+    return posts.length > 0 || validEmpty;
   }).catch((e) => {
     throw new InstagramFetchError(
       e.code || 'SCRAPE_FAILED',
@@ -867,7 +882,11 @@ async function scrapeInstagramProfile(profileUrl) {
   });
 
   console.log(`📄 Page profil chargée (${(html.length / 1024).toFixed(1)} Ko).`);
-  console.log(`🎯 ${posts.length} publication(s) trouvée(s) sur le profil public.`);
+  if (validEmpty) {
+    console.log('📭 Profil public valide avec 0 publication (toutes les publications ont été supprimées ou archivées).');
+  } else {
+    console.log(`🎯 ${posts.length} publication(s) trouvée(s) sur le profil public.`);
+  }
   return { posts, chromePath, html };
 }
 
